@@ -7,7 +7,7 @@ agent_os_version: 1.4.1
 
 agents:
   claude_code:
-    enabled: false
+    enabled: true
   cursor:
     enabled: false
 
@@ -16,12 +16,15 @@ project_types:
     instructions: ~/.agent-os/instructions
     standards: ~/.agent-os/standards
 
-  # type_a:
-  #   instructions: ~/.agent-os/project_types/type_a/instructions
-  #   standards: ~/.agent-os/project_types/type_a/standards
+  svelte:
+    instructions: ~/.agent-os/instructions
+    standards: ~/.agent-os/project_types/svelte/standards
 
-  # type_b:
-  #   instructions: ~/.agent-os/project_types/type_b/instructions
-  #   standards: ~/.agent-os/project_types/type_b/standards
+  bun:
+    instructions: ~/.agent-os/instructions
+    standards: ~/.agent-os/project_types/bun/standards
+  bun-cli:
+    instructions: ~/.agent-os/instructions
+    standards: ~/.agent-os/project_types/bun-cli/standards
 
 default_project_type: default

@@ -14,12 +14,12 @@ ELSE:
 ## General Formatting
 
 ### Indentation
-- Use 2 spaces for indentation (never tabs)
+- Use tabs
 - Maintain consistent indentation throughout files
 - Align nested structures for readability
 
 ### Naming Conventions
-- **Methods and Variables**: Use snake_case (e.g., `user_profile`, `calculate_total`)
+- **Methods and Variables**: Use camel case (e.g., `userProfile`, `calculateTotal`)
 - **Classes and Modules**: Use PascalCase (e.g., `UserProfile`, `PaymentProcessor`)
 - **Constants**: Use UPPER_SNAKE_CASE (e.g., `MAX_RETRY_COUNT`)
 
@@ -37,8 +37,8 @@ ELSE:
 - Keep comments concise and relevant
 </conditional-block>
 
-<conditional-block task-condition="html-css-tailwind" context-check="html-css-style">
-IF current task involves writing or updating HTML, CSS, or TailwindCSS:
+<conditional-block task-condition="html-css-picocss" context-check="html-css-style">
+IF current task involves writing or updating HTML, CSS, or PicoCSS:
   IF html-style.md AND css-style.md already in context:
     SKIP: Re-reading these files
     NOTE: "Using HTML/CSS style guides already in context"
@@ -47,7 +47,7 @@ IF current task involves writing or updating HTML, CSS, or TailwindCSS:
       IF current agent is Claude Code AND context-fetcher agent exists:
         USE: @agent:context-fetcher
         REQUEST: "Get HTML formatting rules from code-style/html-style.md"
-        REQUEST: "Get CSS and TailwindCSS rules from code-style/css-style.md"
+        REQUEST: "Get CSS and PicoCSS rules from code-style/css-style.md"
         PROCESS: Returned style rules
       ELSE:
         READ the following style guides (only if not already in context):
